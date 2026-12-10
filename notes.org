@@ -20,6 +20,9 @@
 - music21: https://music21.org/
   - modeled after notation / MusicXML
   - graph of objects representation
+  - streams mix different types of objects (but can filter)
+  - objects have onset and optionally duration (similar to events)
+  - time-span trees represent objects by time span, organized in an AVL tree
 - partitura: https://github.com/CPJKU/partitura
   - notation-oriented (MusicXML) + feature extraction for MIR\ML
   - graph-of-objects
